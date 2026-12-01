@@ -2,124 +2,98 @@
 
 **Knowledge Management · AI-Enabled Information Systems · Digital Humanities**
 
-I'm a Montréal-based bilingual IT/KM professional, independent researcher, and Founder and Director of the [Metapattern Institute](https://metapattern.org). My work focuses on knowledge management, AI-enabled information systems, and digital humanities, including the development of information resources and systems that support the organization, preservation, discovery, and use of knowledge.
+I'm a Montréal-based bilingual IT/KM professional and independent researcher. My work focuses on knowledge management, AI-enabled information systems, and the digital humanities, including the development of information resources and systems that support the organization, preservation, discovery, and use of knowledge.
 
 I have more than twenty years of professional experience in business development, management consulting, financial services, enterprise technology, and organizational operations across the private and nonprofit sectors. My background includes client and account management, organizational development, technology assessments, and the evaluation and improvement of business services and operations.
-
-At the Metapattern Institute, I oversee organizational development, research infrastructure, information systems, and digital publishing. The Institute is an independent research and knowledge mobilization organization concerned with health, technology, and public life. My current projects include research libraries, digital collections, and AI-assisted tools for research and information management. This work draws on my professional experience as well as longstanding interests in interdisciplinary scholarship, organizational learning, and the relationship between knowledge and practice.
 
 ## Professional Capabilities
 
 **Knowledge Management & Information Systems**
 
-I develop information systems that support the organization, management, and use of knowledge. My experience includes relational databases, structured records, documentation, classification, workflow development, and the integration of information across applications.
+My experience in knowledge management and information systems includes information architecture, relational databases, structured records, documentation, metadata management, classification, and the integration of information across applications.
 
-My approach to knowledge management also considers how organizations create and share knowledge, preserve institutional memory, and make professional expertise available to others. I am particularly interested in the relationship between information systems, organizational learning, and the practical conditions that allow people to use knowledge effectively.
+I develop CRM and other business information systems, analyze organizational processes, and design workflows that support planning, coordination, and reporting.
+
+My approach to knowledge management also considers how organizations create and share knowledge, preserve institutional memory, and make professional expertise available to others. I am particularly interested in how information systems support organizational learning.
 
 **Research Libraries & Digital Curation**
 
 I develop research libraries and digital collections that organize publications, bibliographic resources, historical records, and related materials for research and discovery.
 
-This work involves metadata, source verification, classification, bibliographic relationships, digital preservation, and information retrieval. I draw on established practices in library and information science, particularly descriptive standards, provenance, controlled vocabularies, and the relationships among people, publications, organizations, and intellectual traditions.
+I draw on established practices in library and information science, particularly descriptive standards, bibliographic metadata, source verification, provenance, controlled vocabularies, and authority records. My recent work includes academic classification frameworks, faceted search, and interactive knowledge graphs connecting people, publications, organizations, and concepts.
 
 I am also concerned with the long-term preservation and accessibility of research materials, including the historical and intellectual contexts in which they were produced.
 
 **AI-Assisted Research & Technical Development**
 
-I use artificial intelligence extensively in research, programming, information management, software development, documentation, and testing.
+I use artificial intelligence extensively in research, information management, and software development, as well as in business communications, administrative processes, and decision support.
 
-My work combines AI-assisted development with professional judgment, research, and systematic evaluation. I use these tools to investigate technical problems, develop and compare solutions, and assess their performance through testing and review.
+My approach combines AI-assisted programming with professional judgment and systematic evaluation. I investigate technical problems, define requirements, compare solutions, and direct their implementation.
 
-My technical practices include relational data management, Git-based version control, software prototyping, technical documentation, quality assurance, and testing across applications and systems.
+My technical practices include information modelling, relational data management, software prototyping, Git-based version control, technical documentation, and quality assurance. I establish acceptance criteria, oversee regression testing, and manage staged releases and production verification.
 
 **Professional Communication & Digital Production**
 
-I develop websites, interviews, podcasts, research briefings, and digital publications, managing projects from initial planning and editorial development through production and publication.
+I develop bilingual websites, produce interviews and podcasts, and prepare research briefings and digital publications. My experience spans research, writing, editing, technical coordination, and audience development, with an emphasis on communicating specialized subjects to different audiences.
 
-My experience includes interviewing, research, writing, editing, audience development, technical coordination, and communicating specialized subjects to different audiences.
+My work also encompasses institutional communications and the evaluation of digital publishing and communication systems.
 
 **Business Development & Enterprise Technology**
 
-My commercial experience includes B2B technology sales, business development, account management, and work with software, cloud services, and managed IT solutions. I have worked with Salesforce and HubSpot CRM, Microsoft business applications, and enterprise technology products and services.
+My commercial experience includes B2B technology sales, business development, account management, and client relations, with a focus on software, cloud services, and managed IT solutions. I have worked with Salesforce and HubSpot CRM, Microsoft business applications, and other enterprise technologies.
 
-This background has given me extensive experience in client relations, business technology markets, and account development.
+My entrepreneurial work has included business planning, establishing vendor and channel relationships, and assessing the costs, requirements, and suitability of business applications and services.
 
 **Management Consulting & Technology Assessments**
 
-My management consulting experience includes organizational development, service improvement, and technology assessment across commercial and nonprofit settings. I have worked with organizations to identify needs, evaluate alternatives, improve operations, and assess how technology can support their services and objectives.
+My management consulting experience includes organizational development and service improvement across commercial and nonprofit settings. I have worked with organizations to identify needs, evaluate alternatives, and improve their operations. My organizational development work also encompasses strategic and business planning, governance, financial administration, and stakeholder relations.
 
-Technology assessments also complement my work in knowledge management, particularly where changes in information systems affect professional expertise, organizational learning, and institutional capacity. These relationships are relevant to my interests in artificial intelligence and its organizational, social, and ethical implications.
+My technology assessments address the suitability of information systems for organizational needs, professional practice, and knowledge management. I am particularly interested in the practical implications of adopting artificial intelligence and other emerging technologies.
 
-## Current Work & Projects
+## Independent Projects
+
+Alongside my professional employment, I pursue independent work in research, scholarly publishing, information systems, and entrepreneurial and organizational development.
+
+### erikhaines.org & Integral [+] Facticity
+
+My [personal website](https://erikhaines.org) is the home of my independent research, writing, and technical development. [Integral \[+\] Facticity](https://erikhaines.org/integral-facticity) is my interdisciplinary publication and research project, which grew out of the podcast I launched in 2022 and subsequently expanded through my writing on Substack.
+
+**Independent Research, Writing & Communication**
+
+Through essays, articles, reviews, and podcast conversations, I explore philosophy, religious studies, critical theory, political thought, intellectual history, and human development. I also engage with contemporary debates in online intellectual communities and document how ideas develop, circulate, and influence scholarly and public discussion.
+
+**Research Libraries, Information Systems & Digital Development**
+
+In November 2026, I launched the [Integral \[+\] Facticity Library](https://erikhaines.org/integral-facticity/library), an interdisciplinary scholarly library and research portal incorporating a hierarchical academic classification framework, structured metadata, digital collections, unified search, and an interactive knowledge graph.
+
+The project brings library and information-science practices together with database development and AI-assisted programming to provide new ways of exploring scholarly material. It is also a foundation for developing further research collections and resources.
 
 ### Metapattern Institute
 
-I established Metapattern in 2018 as a communications, marketing, and managed IT services business alongside my professional employment. It subsequently developed into the [Metapattern Institute](https://metapattern.org), adopting its public research and knowledge mobilization mission in 2024. I continue to direct the Institute on a part-time basis.
+I established Metapattern in 2018 as a communications, marketing, and managed IT services venture. In November 2024, I publicly articulated its present research and knowledge mobilization identity as the [Metapattern Institute](https://metapattern.org), an independent initiative concerned with health, technology, and public life.
 
-As Founder and Director, I am responsible for institutional planning and development. My work draws on experience in management consulting, technology, and organizational operations, alongside my independent research and intellectual interests.
+As Founder and Director, my work encompasses organizational strategy, business planning, governance, financial administration, research development, and professional and scholarly relationship building.
 
-The Institute's research programme addresses knowledge management and organizational learning, research discovery and information access, digital curation and knowledge stewardship, scholarly communication, knowledge brokering, and knowledge mobilization.
+I have developed organizational information systems supporting CRM, planning, operations, research, and knowledge management, and directed the development of digital communications and research infrastructure. The Institute also provides a setting for my technology assessments and the evaluation of AI in organizational practice.
 
-Current priorities include developing research resources and institutional information systems, strengthening the Institute's organizational foundations, and pursuing opportunities for research and collaboration. These activities support its broader mission of connecting scholarly research with professional practice and public life.
-
-### Research Libraries, Information Systems & Digital Development
-
-My technical projects include the development of research collections, relational information systems, digital repositories, and tools for organizing and discovering scholarly resources.
-
-These projects apply library and information-science practices alongside database development and AI-assisted programming to the organization and discovery of connected resources.
-
-An important consideration throughout this work is preserving the provenance, context, and integrity of information while making research collections accessible and useful to others.
-
-### Independent Research, Writing & Communication
-
-My independent research and writing explore philosophy, religious studies, critical theory, political thought, intellectual history, and human development.
-
-Through articles, reviews, essays, and the *Integral [+] Facticity Podcast*, I engage with contemporary debates and intellectual traditions, including discussions taking place in online intellectual communities.
-
-I am also interested in documenting intellectual history and the ways ideas develop, circulate, and influence scholarly and public discussion.
-
-## Intellectual & Emerging Professional Interests
+## Research & Intellectual Interests
 
 My philosophical work includes the continuing development of **Integral Facticity** and **Enactive Fallibilism**, informed by interests in epistemology, phenomenology, contextual behavioral science, political philosophy, and human development.
 
-At the Metapattern Institute, these concepts form part of a broader [philosophical orientation](https://metapattern.org/theory-praxis.html) that brings integral humanism and integral pluralism into conversation with the digital humanities, information science, and the social sciences. The Institute's six paired axes are:
+My research also explores the relationship between knowledge, technology, and society, including how artificial intelligence is changing human judgment, organizational learning, professional practice, and the production and circulation of knowledge.
 
-1. **Integral Facticity [+] Enactive Fallibilism**
-2. **Health Informatics [+] Integral Human Development**
-3. **Digital Ethnography [+] Political Anthropology**
-4. **Digital Technology [+] Integral Humanism**
-5. **Digital Curation [+] Knowledge Management**
-6. **Library Management [+] Information Science**
-
-These axes are related points of inquiry, not separate programmes. They connect questions of human agency, development, knowledge, and institutions with the ways information and technology shape practical life.
-
-I am particularly interested in how artificial intelligence is changing the relationship between human understanding and information systems, including the implications for judgment, organizational learning, and professional practice.
-
-My broader interests include:
-
-- **Digital Humanities & Knowledge Management** — Research libraries, digital collections, knowledge graphs, information systems, and the organization and circulation of knowledge.
-- **AI Information Systems & Society** — Emerging AI capabilities, knowledge systems, organizational learning, human judgment, and the adoption of intelligent technologies.
-- **Health Information Systems** — Information management and technology in healthcare services, research, and organizational operations.
-- **Organizational Development & Technology Adoption** — The relationship between emerging technologies, organizational needs, professional practices, and institutional change.
-- **Nonprofit & Third-Sector Development** — Organizational development, management consulting, information systems, and knowledge mobilization.
-
-These interests inform my current projects and professional development.
+My interdisciplinary interests extend to the digital humanities, information science, health informatics, intellectual history, and social and political theory.
 
 ## Professional Interests & Opportunities
 
-I'm interested in professional roles, consulting engagements, and collaborations that draw on my experience in business development, management consulting, enterprise technology, knowledge management, and information systems.
+I'm interested in professional roles, consulting engagements, and collaborations in enterprise AI and knowledge software, business systems analysis, technology assessments, organizational development, client and solution advisory work, research infrastructure, the digital humanities, and knowledge mobilization.
 
-Areas of particular interest include enterprise AI and knowledge software, technology assessment, organizational development, client and solution advisory roles, research infrastructure, digital humanities, and knowledge mobilization.
-
-I am interested in working with organizations to assess their needs, improve services and operations, develop knowledge-management capabilities, and make effective use of emerging technologies.
+I am particularly interested in helping organizations assess their needs, improve services and operations, and develop their information systems and knowledge-management capabilities, including in healthcare and nonprofit settings.
 
 ## Online Presence
 
-My personal website, **erikhaines.org**, brings together my articles, essays, reviews, the *Integral [+] Facticity Podcast*, and developing research-library and discovery resources.
-
-The **Metapattern Institute** website presents the organization's mission, research programme, and institutional development.
-
 - [Personal Website — erikhaines.org](https://erikhaines.org)
 - [Integral [+] Facticity — Articles & Podcast](https://erikhaines.org/integral-facticity)
+- [Integral [+] Facticity — Library](https://erikhaines.org/integral-facticity/library)
 - [Substack — Notes & Conversations](https://erikhaines.substack.com)
 - [Metapattern Institute](https://metapattern.org)
