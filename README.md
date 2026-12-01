@@ -68,6 +68,8 @@ In November 2026, I launched the [Integral \[+\] Facticity Library](https://erik
 
 The project brings library and information-science practices together with database development and AI-assisted programming to provide new ways of exploring scholarly material. It is also a foundation for developing further research collections and resources.
 
+**GitHub Project:** [erikhaines.org & Integral \[+\] Facticity](https://github.com/users/erik-haines/projects/2)
+
 ### Metapattern Institute
 
 I established Metapattern in 2018 as a communications, marketing, and managed IT services venture. In November 2024, I publicly articulated its present research and knowledge mobilization identity as the [Metapattern Institute](https://metapattern.org), an independent initiative concerned with health, technology, and public life.
@@ -75,6 +77,8 @@ I established Metapattern in 2018 as a communications, marketing, and managed IT
 As Founder and Director, my work encompasses organizational strategy, business planning, governance, financial administration, research development, and professional and scholarly relationship building.
 
 I have developed organizational information systems supporting CRM, planning, operations, research, and knowledge management, and directed the development of digital communications and research infrastructure. The Institute also provides a setting for my technology assessments and the evaluation of AI in organizational practice.
+
+**GitHub Project:** [Metapattern Institute](https://github.com/users/erik-haines/projects/3)
 
 ## Research & Intellectual Interests
 
